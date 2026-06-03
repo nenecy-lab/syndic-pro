@@ -1,0 +1,6 @@
+{
+  "name": "Syndic Pro",
+  "description": "SaaS moderne de gestion de syndic de copropriété pour immeubles : budgets, tantièmes, incidents, assemblées générales, votes et espace documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

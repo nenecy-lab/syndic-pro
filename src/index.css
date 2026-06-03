@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", var(--font-sans);
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-50: #efeffd;
+  --color-brand-100: #e0e0fc;
+  --color-brand-200: #c5c5fa;
+  --color-brand-300: #9e9ef6;
+  --color-brand-400: #7575f0;
+  --color-brand-500: #6366f1; /* Indigo-500 from design */
+  --color-brand-600: #4f46e5; /* Indigo-600 */
+  --color-brand-700: #4338ca;
+  --color-brand-800: #3730a3;
+  --color-brand-900: #312e81;
+
+  --color-dark-bg: #0f0f11;
+  --color-dark-surface: #121214;
+  --color-dark-card: #1e1e22;
+  --color-dark-border: #2a2a2d;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0f0f11;
+  color: #d1d5db; /* gray-300 */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4f46e5;
+}
+
+/* Base Card & Container background overrides */
+.bg-white {
+  background-color: #1e1e22 !important;
+}
+
+.bg-slate-50 {
+  background-color: #25252a !important;
+}
+
+.bg-slate-100 {
+  background-color: #121214 !important;
+}
+
+.bg-slate-200 {
+  background-color: #2a2a2d !important;
+}
+
+.bg-brand-50, .bg-brand-100 {
+  background-color: rgba(99, 102, 241, 0.1) !important;
+}
+
+/* Borders overrides */
+.border-slate-100, .border-slate-200, .border-slate-300, .border-slate-50, .border-slate-150 {
+  border-color: #2a2a2d !important;
+}
+
+.border-white\/10 {
+  border-color: #2a2a2d !important;
+}
+
+/* Text color overrides to ensure excellent readability */
+.text-slate-900, .text-slate-950, .text-indigo-950, .text-slate-800, .text-slate-700, .text-zinc-800, .text-zinc-900 {
+  color: #ffffff !important;
+}
+
+.text-slate-505, .text-slate-500, .text-slate-605, .text-slate-600 {
+  color: #9ca3af !important; /* gray-400 equivalent for balanced contrast */
+}
+
+.text-slate-400, .text-slate-405 {
+  color: #6b7280 !important; /* gray-500 */
+}
+
+.text-brand-700, .text-brand-600 {
+  color: #818cf8 !important; /* light indigo */
+}
+
+/* Interactive tables and lists hover state */
+.hover\:bg-slate-50\/50:hover, 
+.hover\:bg-slate-50:hover, 
+.hover\:bg-slate-100:hover, 
+.hover\:bg-slate-100\/70:hover, 
+.hover\:bg-gray-50:hover {
+  background-color: #25252a !important;
+}
+
+/* Button & interactive badge state corrections */
+button.bg-slate-900, button.bg-slate-950 {
+  background-color: #4f46e5 !important; /* Make buttons pop in gorgeous indigo match */
+  color: #ffffff !important;
+}
+
+button.bg-slate-900:hover, button.bg-slate-950:hover {
+  background-color: #6366f1 !important;
+}
+
+/* Modal dark overlay background and blur */
+.fixed.inset-0.bg-black\/40, 
+.fixed.inset-0.bg-slate-900\/40, 
+.fixed.inset-0.bg-black\/50,
+.fixed.inset-0.bg-slate-900\/60 {
+  background-color: rgba(8, 8, 10, 0.75) !important;
+  backdrop-filter: blur(8px) !important;
+}
+
+/* Custom styles for form controls to align with dark palette */
+input, select, textarea {
+  background-color: #121214 !important;
+  border-color: #2a2a2d !important;
+  color: #ffffff !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 1px #6366f1 !important;
+}
+
+/* Custom badges alerts coloring */
+.bg-amber-50, .bg-amber-50\/40, .bg-amber-100\/60, .bg-amber-100 {
+  background-color: rgba(245, 158, 11, 0.08) !important;
+  border-color: rgba(245, 158, 11, 0.15) !important;
+}
+.text-amber-900, .text-amber-805, .text-amber-800, .text-amber-700 {
+  color: #fbbf24 !important; /* gold alert */
+}
+
+.bg-rose-50, .bg-rose-500\/10, .bg-rose-50\/50 {
+  background-color: rgba(244, 63, 94, 0.08) !important;
+  border-color: rgba(244, 63, 94, 0.15) !important;
+}
+.text-rose-600, .text-rose-700, .text-rose-800, .text-rose-900 {
+  color: #f87171 !important; /* bright rose warning */
+}
+
+.bg-emerald-50, .bg-emerald-50\/10 {
+  background-color: rgba(16, 185, 129, 0.08) !important;
+  border-color: rgba(16, 185, 129, 0.15) !important;
+}
+.text-emerald-600, .text-emerald-700, .text-emerald-800 {
+  color: #34d399 !important; /* mint green status */
+}
+
+/* Slogan / Accent highlights */
+.bg-indigo-50, .bg-indigo-55, .bg-indigo-50\/50 {
+  background-color: rgba(99, 102, 241, 0.08) !important;
+  border-color: rgba(99, 102, 241, 0.15) !important;
+}
+.text-indigo-600, .text-indigo-700, .text-indigo-805 {
+  color: #818cf8 !important; /* bright indigo/purple accent */
+}
